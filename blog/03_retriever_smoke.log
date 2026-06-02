@@ -1,0 +1,28 @@
+warning: `VIRTUAL_ENV=/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9` does not match the project environment path `.venv` and will be ignored; use `--active` to target the active environment instead
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+======================================================================
+Q: movies about consciousness and AI
+----------------------------------------------------------------------
+Loading model 'all-MiniLM-L6-v2' (first run downloads ~90MB)...
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 9277.64it/s]
+/Users/poojadolas/projects/graphrag-arango-starter/src/embed.py:33: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  print(f"  loaded. embedding dim = {_model.get_sentence_embedding_dimension()}")
+  loaded. embedding dim = 384
+  0.3627  [people]  Christopher Nolan
+  0.3581  [movies]  Ex Machina
+  0.3534  [people]  Cillian Murphy
+
+======================================================================
+Q: dreams or memory
+----------------------------------------------------------------------
+  0.4116  [movies]  Memento
+  0.3495  [movies]  Inception
+  0.2453  [movies]  The Matrix
+
+======================================================================
+Q: who plays Trinity in The Matrix
+----------------------------------------------------------------------
+  0.7819  [people]  Carrie-Anne Moss
+  0.4995  [movies]  The Matrix Reloaded
+  0.4960  [people]  Keanu Reeves

@@ -1,0 +1,29 @@
+warning: `VIRTUAL_ENV=/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9` does not match the project environment path `.venv` and will be ignored; use `--active` to target the active environment instead
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+=== GRAPH | k=5 | 10 questions ===
+
+Loading model 'all-MiniLM-L6-v2' (first run downloads ~90MB)...
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 20289.94it/s]
+/Users/poojadolas/projects/graphrag-arango-starter/src/embed.py:33: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  print(f"  loaded. embedding dim = {_model.get_sentence_embedding_dimension()}")
+  loaded. embedding dim = 384
+  [OK ]   q1  ( 2318 ms)  What is The Matrix about?
+  [OK ]   q2  (   33 ms)  Who directed Inception?
+  [OK ]   q3  (   32 ms)  Who are the main actors in The Matrix?
+  [MISS]   q4  (   34 ms)  What other movies feature actors who appeared in The Matrix?
+  [OK ]   q5  (   32 ms)  Which movies explore artificial intelligence and consciousness?
+  [OK ]   q6  (   20 ms)  Recommend a movie about dreams or memory.
+  [OK ]   q7  (   36 ms)  How many sci-fi movies are in the dataset?
+  [OK ]   q8  (   33 ms)  Which director made the most movies about non-linear time or memory?
+  [OK ]   q9  (   20 ms)  Compare Inception and Interstellar.
+  [OK ]  q10  (   32 ms)  What is the average rating of Christopher Nolan's films in the dataset?
+
+--- Summary ---
+  n_questions: 10
+  n_hits: 9
+  hit_rate: 0.9
+  latency_p50_ms: 32.5
+  latency_max_ms: 2317.8
+
+Wrote eval/results_graph.json

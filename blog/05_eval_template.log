@@ -1,0 +1,23 @@
+warning: `VIRTUAL_ENV=/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9` does not match the project environment path `.venv` and will be ignored; use `--active` to target the active environment instead
+
+=== TEMPLATE | k=5 | 10 questions ===
+
+  [MISS]   q1  (    0 ms)  What is The Matrix about?
+  [OK ]   q2  (    2 ms)  Who directed Inception?
+  [OK ]   q3  (    1 ms)  Who are the main actors in The Matrix?
+  [OK ]   q4  (    2 ms)  What other movies feature actors who appeared in The Matrix?
+  [MISS]   q5  (    0 ms)  Which movies explore artificial intelligence and consciousness?
+  [MISS]   q6  (    0 ms)  Recommend a movie about dreams or memory.
+  [OK ]   q7  (    1 ms)  How many sci-fi movies are in the dataset?
+  [OK ]   q8  (    2 ms)  Which director made the most movies about non-linear time or memory?
+  [OK ]   q9  (    1 ms)  Compare Inception and Interstellar.
+  [OK ]  q10  (    2 ms)  What is the average rating of Christopher Nolan's films in the dataset?
+
+--- Summary ---
+  n_questions: 10
+  n_hits: 7
+  hit_rate: 0.7
+  latency_p50_ms: 1.4
+  latency_max_ms: 2.2
+
+Wrote eval/results_template.json

@@ -1,0 +1,538 @@
+{
+  "retriever": "graph",
+  "k": 5,
+  "summary": {
+    "n_questions": 10,
+    "n_hits": 9,
+    "hit_rate": 0.9,
+    "latency_p50_ms": 32.5,
+    "latency_max_ms": 2317.8
+  },
+  "per_question": [
+    {
+      "id": "q1",
+      "category": "lookup",
+      "question": "What is The Matrix about?",
+      "expected_entities": [
+        "matrix"
+      ],
+      "hit": true,
+      "latency_ms": 2317.8,
+      "top_k": [
+        {
+          "score": 1.3959,
+          "collection": "people",
+          "key": "carrie_anne",
+          "title_or_name": "Carrie-Anne Moss",
+          "hop": 0,
+          "via": null
+        },
+        {
+          "score": 1.3895,
+          "collection": "movies",
+          "key": "matrix_reloaded",
+          "title_or_name": "The Matrix Reloaded",
+          "hop": 0,
+          "via": null
+        },
+        {
+          "score": 1.386,
+          "collection": "movies",
+          "key": "matrix",
+          "title_or_name": "The Matrix",
+          "hop": 0,
+          "via": null
+        },
+        {
+          "score": 1.3438,
+          "collection": "people",
+          "key": "keanu",
+          "title_or_name": "Keanu Reeves",
+          "hop": 0,
+          "via": null
+        },
+        {
+          "score": 1.2356,
+          "collection": "people",
+          "key": "wachowskis",
+          "title_or_name": "The Wachowskis",
+          "hop": 1,
+          "via": "movies/matrix_reloaded"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "category": "lookup",
+      "question": "Who directed Inception?",
+      "expected_entities": [
+        "nolan",
+        "inception"
+      ],
+      "hit": true,
+      "latency_ms": 32.6,
+      "top_k": [
+        {
+          "score": 0.9614,
+          "collection": "people",
+          "key": "nolan",
+          "title_or_name": "Christopher Nolan",
+          "hop": 0,
+          "via": null
+        },
+        {
+          "score": 0.883,
+          "collection": "movies",
+          "key": "inception",
+          "title_or_name": "Inception",
+          "hop": 0,
+          "via": null
+        },
+        {
+          "score": 0.8358,
+          "collection": "movies",
+          "key": "interstellar",
+          "title_or_name": "Interstellar",
+          "hop": 0,
+          "via": null
+        },
+        {
+          "score": 0.7211,
+          "collection": "movies",
+          "key": "oppenheimer",
+          "title_or_name": "Oppenheimer",
+          "hop": 1,
+          "via": "movies/inception"
+        },
+        {
+          "score": 0.7211,
+          "collection": "movies",
+          "key": "dark_knight",
+          "title_or_name": "The Dark Knight",
+          "hop": 1,
+          "via": "movies/inception"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "category": "1-hop",
+      "question": "Who are the main actors in The Matrix?",
+      "expected_entities": [
+        "keanu",
+        "carrie_anne",
+        "laurence"
+      ],
+      "hit": true,
+      "latency_ms": 32.3,
+      "top_k": [
+        {
+          "score": 1.6573,
+          "collection": "movies",
+          "key": "matrix_reloaded",
+          "title_or_name": "The Matrix Reloaded",
+          "hop": 0,
+          "via": null
+        },
+        {
+          "score": 1.6451,
+          "collection": "people",
+          "key": "carrie_anne",
+          "title_or_name": "Carrie-Anne Moss",
+          "hop": 0,
+          "via": null
+        },
+        {
+          "score": 1.6365,
+          "collection": "people",
+          "key": "keanu",
+          "title_or_name": "Keanu Reeves",
+          "hop": 0,
+          "via": null
+        },
+        {
+          "score": 1.6196,
+          "collection": "movies",
+          "key": "matrix",
+          "title_or_name": "The Matrix",
+          "hop": 0,
+          "via": null
+        },
+        {
+          "score": 1.3984,
+          "collection": "people",
+          "key": "wachowskis",
+          "title_or_name": "The Wachowskis",
+          "hop": 1,
+          "via": "movies/matrix_reloaded"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "category": "2-hop",
+      "question": "What other movies feature actors who appeared in The Matrix?",
+      "expected_entities": [
+        "john_wick"
+      ],
+      "hit": false,
+      "latency_ms": 34.0,
+      "top_k": [
+        {
+          "score": 1.5685,
+          "collection": "people",
+          "key": "carrie_anne",
+          "title_or_name": "Carrie-Anne Moss",
+          "hop": 0,
+          "via": null
+        },
+        {
+          "score": 1.56,
+          "collection": "movies",
+          "key": "matrix_reloaded",
+          "title_or_name": "The Matrix Reloaded",
+          "hop": 0,
+          "via": null
+        },
+        {
+          "score": 1.5513,
+          "collection": "people",
+          "key": "keanu",
+          "title_or_name": "Keanu Reeves",
+          "hop": 0,
+          "via": null
+        },
+        {
+          "score": 1.5382,
+          "collection": "movies",
+          "key": "matrix",
+          "title_or_name": "The Matrix",
+          "hop": 0,
+          "via": null
+        },
+        {
+          "score": 1.2999,
+          "collection": "people",
+          "key": "wachowskis",
+          "title_or_name": "The Wachowskis",
+          "hop": 1,
+          "via": "movies/matrix_reloaded"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "category": "semantic",
+      "question": "Which movies explore artificial intelligence and consciousness?",
+      "expected_entities": [
+        "matrix",
+        "her",
+        "ex_machina"
+      ],
+      "hit": true,
+      "latency_ms": 31.6,
+      "top_k": [
+        {
+          "score": 0.6872,
+          "collection": "movies",
+          "key": "ex_machina",
+          "title_or_name": "Ex Machina",
+          "hop": 0,
+          "via": null
+        },
+        {
+          "score": 0.6799,
+          "collection": "people",
+          "key": "garland",
+          "title_or_name": "Alex Garland",
+          "hop": 0,
+          "via": null
+        },
+        {
+          "score": 0.6464,
+          "collection": "movies",
+          "key": "matrix",
+          "title_or_name": "The Matrix",
+          "hop": 0,
+          "via": null
+        },
+        {
+          "score": 0.6313,
+          "collection": "people",
+          "key": "wachowskis",
+          "title_or_name": "The Wachowskis",
+          "hop": 0,
+          "via": null
+        },
+        {
+          "score": 0.6143,
+          "collection": "people",
+          "key": "nolan",
+          "title_or_name": "Christopher Nolan",
+          "hop": 0,
+          "via": null
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "category": "semantic",
+      "question": "Recommend a movie about dreams or memory.",
+      "expected_entities": [
+        "inception",
+        "memento"
+      ],
+      "hit": true,
+      "latency_ms": 19.8,
+      "top_k": [
+        {
+          "score": 0.8427,
+          "collection": "people",
+          "key": "nolan",
+          "title_or_name": "Christopher Nolan",
+          "hop": 0,
+          "via": null
+        },
+        {
+          "score": 0.8039,
+          "collection": "movies",
+          "key": "memento",
+          "title_or_name": "Memento",
+          "hop": 0,
+          "via": null
+        },
+        {
+          "score": 0.7831,
+          "collection": "movies",
+          "key": "inception",
+          "title_or_name": "Inception",
+          "hop": 0,
+          "via": null
+        },
+        {
+          "score": 0.632,
+          "collection": "movies",
+          "key": "oppenheimer",
+          "title_or_name": "Oppenheimer",
+          "hop": 1,
+          "via": "movies/memento"
+        },
+        {
+          "score": 0.632,
+          "collection": "movies",
+          "key": "dark_knight",
+          "title_or_name": "The Dark Knight",
+          "hop": 1,
+          "via": "movies/memento"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "category": "aggregation",
+      "question": "How many sci-fi movies are in the dataset?",
+      "expected_entities": [],
+      "hit": true,
+      "latency_ms": 36.1,
+      "top_k": [
+        {
+          "score": 0.8681,
+          "collection": "people",
+          "key": "wachowskis",
+          "title_or_name": "The Wachowskis",
+          "hop": 0,
+          "via": null
+        },
+        {
+          "score": 0.8645,
+          "collection": "people",
+          "key": "keanu",
+          "title_or_name": "Keanu Reeves",
+          "hop": 0,
+          "via": null
+        },
+        {
+          "score": 0.8583,
+          "collection": "movies",
+          "key": "matrix_reloaded",
+          "title_or_name": "The Matrix Reloaded",
+          "hop": 0,
+          "via": null
+        },
+        {
+          "score": 0.8564,
+          "collection": "movies",
+          "key": "matrix",
+          "title_or_name": "The Matrix",
+          "hop": 0,
+          "via": null
+        },
+        {
+          "score": 0.712,
+          "collection": "people",
+          "key": "laurence",
+          "title_or_name": "Laurence Fishburne",
+          "hop": 1,
+          "via": "movies/matrix_reloaded"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "category": "multi-hop-semantic",
+      "question": "Which director made the most movies about non-linear time or memory?",
+      "expected_entities": [
+        "nolan"
+      ],
+      "hit": true,
+      "latency_ms": 32.6,
+      "top_k": [
+        {
+          "score": 1.3672,
+          "collection": "people",
+          "key": "nolan",
+          "title_or_name": "Christopher Nolan",
+          "hop": 0,
+          "via": null
+        },
+        {
+          "score": 1.1501,
+          "collection": "movies",
+          "key": "inception",
+          "title_or_name": "Inception",
+          "hop": 1,
+          "via": "movies/oppenheimer"
+        },
+        {
+          "score": 0.9984,
+          "collection": "movies",
+          "key": "oppenheimer",
+          "title_or_name": "Oppenheimer",
+          "hop": 0,
+          "via": null
+        },
+        {
+          "score": 0.9775,
+          "collection": "movies",
+          "key": "memento",
+          "title_or_name": "Memento",
+          "hop": 0,
+          "via": null
+        },
+        {
+          "score": 0.9718,
+          "collection": "movies",
+          "key": "dark_knight",
+          "title_or_name": "The Dark Knight",
+          "hop": 0,
+          "via": null
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "category": "comparison",
+      "question": "Compare Inception and Interstellar.",
+      "expected_entities": [
+        "inception",
+        "interstellar"
+      ],
+      "hit": true,
+      "latency_ms": 20.0,
+      "top_k": [
+        {
+          "score": 1.0586,
+          "collection": "people",
+          "key": "nolan",
+          "title_or_name": "Christopher Nolan",
+          "hop": 0,
+          "via": null
+        },
+        {
+          "score": 1.0322,
+          "collection": "movies",
+          "key": "interstellar",
+          "title_or_name": "Interstellar",
+          "hop": 0,
+          "via": null
+        },
+        {
+          "score": 0.9123,
+          "collection": "movies",
+          "key": "inception",
+          "title_or_name": "Inception",
+          "hop": 0,
+          "via": null
+        },
+        {
+          "score": 0.794,
+          "collection": "movies",
+          "key": "oppenheimer",
+          "title_or_name": "Oppenheimer",
+          "hop": 1,
+          "via": "movies/interstellar"
+        },
+        {
+          "score": 0.794,
+          "collection": "movies",
+          "key": "dark_knight",
+          "title_or_name": "The Dark Knight",
+          "hop": 1,
+          "via": "movies/interstellar"
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "category": "filter+aggregation",
+      "question": "What is the average rating of Christopher Nolan's films in the dataset?",
+      "expected_entities": [
+        "nolan"
+      ],
+      "hit": true,
+      "latency_ms": 32.2,
+      "top_k": [
+        {
+          "score": 0.9952,
+          "collection": "people",
+          "key": "nolan",
+          "title_or_name": "Christopher Nolan",
+          "hop": 0,
+          "via": null
+        },
+        {
+          "score": 0.9185,
+          "collection": "movies",
+          "key": "interstellar",
+          "title_or_name": "Interstellar",
+          "hop": 0,
+          "via": null
+        },
+        {
+          "score": 0.7376,
+          "collection": "people",
+          "key": "matt_mcc",
+          "title_or_name": "Matthew McConaughey",
+          "hop": 0,
+          "via": null
+        },
+        {
+          "score": 0.7053,
+          "collection": "movies",
+          "key": "dark_knight",
+          "title_or_name": "The Dark Knight",
+          "hop": 0,
+          "via": null
+        },
+        {
+          "score": 0.6228,
+          "collection": "movies",
+          "key": "oppenheimer",
+          "title_or_name": "Oppenheimer",
+          "hop": 1,
+          "via": "movies/dark_knight"
+        }
+      ]
+    }
+  ]
+}
